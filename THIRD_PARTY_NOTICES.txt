@@ -1,0 +1,32 @@
+FrameKeep / 帧存 1.0.1
+
+Application source: MIT License (see LICENSE).
+This local desktop tool invokes separately distributed FFmpeg executables.
+No media is uploaded. There are no accounts, analytics, or external services.
+
+FFmpeg
+Project: https://ffmpeg.org/
+License information: https://ffmpeg.org/legal.html
+Source code: https://git.ffmpeg.org/ffmpeg.git
+Bundled ffmpeg binary is obtained through ffmpeg-static 5.3.0, release b6.1.1.
+Binary releases and corresponding source/build materials:
+https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1
+https://github.com/eugeneware/ffmpeg-static
+ffmpeg-static is licensed GPL-3.0-or-later. The binary may include libraries
+with their own licenses; see third-party/ffmpeg-version.txt and its build
+configuration, and the accompanying upstream notices in third-party/.
+
+Bundled ffprobe is obtained through ffprobe-static 3.1.0.
+Package/source: https://github.com/joshwnj/ffprobe-static
+ffprobe-static package wrapper: MIT.
+The FFprobe binary remains subject to its FFmpeg build's license.
+See third-party/ffprobe-version.txt for version/build configuration.
+
+Electron and Chromium
+Electron: https://github.com/electron/electron (MIT)
+Chromium: https://www.chromium.org/ (BSD and third-party licenses)
+Electron's LICENSE and Chromium's LICENSES.chromium.html are included
+alongside the application executable by the Electron distribution.
+
+This installer is an unsigned local build. It does not represent a
+commercially signed release from a verified software publisher.

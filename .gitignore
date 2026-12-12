@@ -1,0 +1,21 @@
+node_modules/
+release/
+test-output/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Local input/output media and personal recordings
+*.qt
+*.mov
+*.mvo
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.ts
+*.m2ts
+*.mts
+*.m4v
